@@ -2,6 +2,8 @@
 
 Start here to build a theme for PerkOS Runtime. PerkOS Runtime and the PerkOS catalogue read the released theme file.
 
+[PerkOS Runtime](https://perkos.xyz/runtime) is the desktop app of [PerkOS AI](https://perkos.xyz), where a small business runs its own team of AI agents on a shared board and approves every result.
+
 ## Create and preview a theme
 
 1. On GitHub, choose **Use this template** and create a repository. Clone your copy and open its root directory.
