@@ -59,7 +59,7 @@ it("refuses to tag a theme that fails validation", () => {
   commitTheme({ ...theme, colors: { ...theme.colors, text: theme.colors.background } });
   const result = run(`v${theme.releaseVersion}`);
   expect(result.status).toBe(1);
-  expect(result.stderr).toContain("text (#1D1029) on background");
+  expect(result.stderr).toContain(`text (${theme.colors.background}) on background`);
   expect(git("tag", "--list")).toBe("");
 });
 
